@@ -112,6 +112,8 @@ def test_s_u(font, text, expected):
     ("soes", [1, 0, 0, -1]),
     ("seus", [1, 0, 0, 1]),
     ("saus", [1, 0, 0, 1]),
+    ("feusla", [0, 0, 0, 1, 0, 0]),
+    ("trausr", [0, 0, 0, 0, 1, 0]),
 ])
 def test_s_diphthongs(font, text, expected):
     assert map_s_direction(shape(text, font)) == expected
