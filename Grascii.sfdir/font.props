@@ -66088,7 +66088,7 @@ ChainSub2: class "s Direction" 9 9 9 26
   Class: 43 r l p b s.left th.under jnt ld.head ld.tail
   Class: 9 a e ea ae
   Class: 31 n m t d ng nk o oe nt mt o.side
-  Class: 1 u
+  Class: 7 u eu au
   Class: 1 i
   Class: 5 tn tm
   BClass: 1 s
@@ -66096,7 +66096,7 @@ ChainSub2: class "s Direction" 9 9 9 26
   BClass: 43 r l p b s.left th.under jnt ld.head ld.tail
   BClass: 9 a e ea ae
   BClass: 31 n m t d ng nk o oe nt mt o.side
-  BClass: 1 u
+  BClass: 7 u eu au
   BClass: 1 i
   BClass: 5 tn tm
   FClass: 1 s
@@ -66104,7 +66104,7 @@ ChainSub2: class "s Direction" 9 9 9 26
   FClass: 43 r l p b s.left th.under jnt ld.head ld.tail
   FClass: 9 a e ea ae
   FClass: 31 n m t d ng nk o oe nt mt o.side
-  FClass: 1 u
+  FClass: 7 u eu au
   FClass: 1 i
   FClass: 5 tn tm
  1 2 0
