@@ -12,6 +12,9 @@ Documentation and source code can be found at: https://github.com/grascii/font
 
 ChangeLog
 
+12 Dec 2026 Grascii Version 0.073
+- Fixed S direction inference between hook diphthongs and consonants
+
 14 Nov 2026 Grascii Version 0.072
 - Updated TH direction inference before OE
 
